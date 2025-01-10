@@ -1,0 +1,1 @@
+https://www.techleadsit.com/blog/details/oracle-integration-cloud-oic-interview-questions-and-answers-for-beginners-to-experts/142
