@@ -1,0 +1,3 @@
+Master advanced inventory and procurement skills with Oracle Fusion SCM Training. Boost your career with real-time expertise and hands-on le...
+
+https://www.techleadsit.com/blog/details/oracle-fusion-scm-training-for-advanced-inventory-and-procurement-skills/147
