@@ -1,0 +1,1 @@
+https://www.techleadsit.com/blog/details/top-20-oracle-fusion-scm-interview-questions-to-ace-your-next-job/151
